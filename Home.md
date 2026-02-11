@@ -123,7 +123,31 @@ This theme uses a unique podium layout for your top 5 games. The order you list 
 
 ---
 
-## 5. Deployment Guides
+## 5. Importing from Backloggd
+If you have a Backloggd account, you can automatically import your games, ratings, and reviews using our scraper script.
+### Method A: Automatic (Recommended)
+1.  **Open your terminal** in this project folder.
+2.  **Install dependencies:**
+    *   `pip install cloudscraper beautifulsoup4 requests`
+3.  **Run the command:**
+    *   `python3 scrape_backloggd.py [your_username]`
+    *   (Example: `python3 scrape_backloggd.py jocaboy`)
+4.  **Wait** for the script to finish.
+### Method B: Manual Cookie (If you get 403 Errors)
+If Method A fails with "403 Forbidden", Backloggd is blocking the bot.
+1.  Export your cookies from your browser (using an extension like "Get cookies.txt LOCALLY").
+2.  Save the file as `cookies.txt` in this project folder.
+3.  Run the script:
+    *   `python3 scrape_backloggd.py [your_username] --cookie cookies.txt`
+**Note:** The script will automatically pull image URLs for the covers, so you don't need to download them manually!
+## Reliability Warning
+**Important:** The scraper is an automated tool and may not be 100% accurate. Common issues include:
+*   **Dates:** The date extracted might default to today's date if the review date isn't found or parsed correctly.
+*   **Text:** Review text might have formatting issues or missing newlines.
+*   **Platform:** The script attempts to find the platform in the review card, but it may default to "PC" or be incorrect if the layout changes.
+---
+
+## 6. Deployment Guides
 
 You can host this website for free! Here are instructions for the most popular platforms.
 
