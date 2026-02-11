@@ -1,5 +1,3 @@
-# The Complete Guide to Your Game Journal
-
 Welcome! This guide is designed for everyone, including those who have never written a line of code. By the end of this, you will have your own personal website to track and review video games.
 
 ---
