@@ -34,6 +34,24 @@ params:
   avatar: "https://your-image-url.com/me.jpg"
 ```
 
+### Adding Social Links
+To add social media links to your profile sidebar, edit the `hugo.yaml` file:
+1.  Open `hugo.yaml`.
+2.  Find the `socials` section under `params`.
+3.  Add your links in this format:
+    ```yaml
+    socials:
+      - name: "Twitter"
+        url: "https://twitter.com/yourhandle"
+        icon: "🐦" 
+      - name: "GitHub"
+        url: "https://github.com/yourusername"
+        icon: "🐙"
+    ```
+    *   **name**: The name of the platform (appears on hover).
+    *   **url**: The link to your profile.
+    *   **icon**: An emoji or text to represent the link.
+
 ### Changing Colors
 We built a simple theme engine. Under `params: colors:`, you can change the hexadecimal color codes to match your colors.
 
