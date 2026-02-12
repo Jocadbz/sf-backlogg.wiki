@@ -143,6 +143,25 @@ This theme uses a unique podium layout for your top 5 games. The order you list 
 
 ## 5. Importing from Backloggd
 If you have a Backloggd account, you can automatically import your games, ratings, and reviews using our scraper script.
+
+### Prerequisites: Python Setup
+To run the scraper, you must have Python installed.
+
+**Windows:**
+1.  Download Python from [python.org](https://www.python.org/downloads/).
+2.  Run the installer and **check "Add Python to PATH"**.
+3.  Open Command Prompt and run: `pip install cloudscraper beautifulsoup4 requests`
+
+**Mac:**
+1.  Open Terminal.
+2.  Install via Homebrew: `brew install python3` (or download from python.org).
+3.  Run: `pip3 install cloudscraper beautifulsoup4 requests`
+
+**Linux:**
+1.  Open Terminal.
+2.  Install Python/Pip (e.g., `sudo apt install python3 python3-pip`).
+3.  Run: `pip3 install cloudscraper beautifulsoup4 requests`
+
 ### Method A: Automatic (Recommended)
 1.  **Open your terminal** in this project folder.
 2.  **Install dependencies:**
