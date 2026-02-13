@@ -320,3 +320,82 @@ jobs:
     *   Upload the contents of the `public` folder to your site's root directory.
 
 **Note:** Every time you add a new game, you must run `hugo` again and re-upload the new files in the `public` folder.
+
+---
+
+## 7. Creating Lists
+
+Lists let you organize your games into custom collections (e.g., "Masterpieces", "Indie Gems", "Games to Play in 2026"). This site supports custom lists that appear in a dedicated Lists tab.
+
+### Step 1: Create the Lists Data File
+
+All your lists are defined in a single YAML file: `data/lists.yaml`. If this file doesn't exist, create it.
+
+### Step 2: Define Your Lists
+
+Open `data/lists.yaml` and add your lists using this format:
+
+```yaml
+- title: "Masterpieces"
+  slug: "masterpieces"
+  description: "Games that defined a generation for me."
+  games:
+    - "elden-ring"
+    - "hollow-knight"
+
+- title: "Indie Gems"
+  slug: "indie-gems"
+  description: "Small teams, big dreams."
+  games:
+    - "hollow-knight"
+    - "celeste"
+```
+
+### Field Explanations
+
+*   **title:** The display name of your list (e.g., "Masterpieces").
+*   **slug:** The URL-friendly version of the title (e.g., "masterpieces"). This will be used in the URL: `/lists/masterpieces/`.
+*   **description:** A short description of the list that appears at the top of the list page.
+*   **games:** A list of game folder names from `content/games/`. Use the **folder name**, not the title.
+
+### Step 3: Add Games to Your List
+
+The `games` field contains the folder names of games you've added to `content/games/`. For example:
+
+*   If you have `content/games/elden-ring/index.md`, use `"elden-ring"`
+*   If you have `content/games/super-mario-odyssey/index.md`, use `"super-mario-odyssey"`
+
+**Important:** The games must already exist in your `content/games/` directory, or they won't appear on the list page.
+
+### Example: Full `data/lists.yaml`
+
+```yaml
+- title: "2026 Backlog"
+  slug: "2026-backlog"
+  description: "Games I plan to play this year."
+  games:
+    - "elden-ring"
+    - "celeste"
+    - "hollow-knight"
+
+- title: "All-Time Favorites"
+  slug: "favorites"
+  description: "The best of the best."
+  games:
+    - "elden-ring"
+
+- title: "Multiplayer Madness"
+  slug: "multiplayer"
+  description: "Games that are better with friends."
+  games:
+    - "overcooked-2"
+    - "mario-kart-8"
+```
+
+### Tips
+
+*   You can add the same game to multiple lists.
+*   The order of games in the `games` array determines the display order on the list page.
+*   Keep slugs lowercase and use hyphens instead of spaces (e.g., "my-list" not "My List").
+
+---
